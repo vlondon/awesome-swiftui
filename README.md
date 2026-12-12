@@ -246,6 +246,7 @@ maxcodes
 * [Animal Crossing New Horizons Companion App](https://github.com/Dimillian/ACHNBrowserUI) by Dimillian (Thomas Ricouard)
 
 ## Apps
+* [Klakk](https://tryklakk.com/en/download/#website-mac) by Levin
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
 * [Photo Widget](https://apps.apple.com/app/id1532588789) by Sindre Sorhus
 
