@@ -261,6 +261,7 @@ maxcodes
 * [Hosting, domains, DNS and analytics workspace for 27 providers, with Swift Charts and adaptive iPad layout](https://github.com/apoorvdarshan/verceltics) by Apoorv Darshan
 * [macOS menu bar app that remembers window layouts and Spaces per external monitor and restores them on reconnect](https://github.com/tumingke0/LayoutKeeper) by tumingke0
 * [Lyricar: synced Spotify lyrics on the Lock Screen, Dynamic Island, widgets and CarPlay](https://github.com/noluyorAbi/lyricar) by noluyorAbi
+* [Calm iOS player for your YouTube channels that skips in-video sponsor reads, built with SwiftUI, SwiftData and CloudKit](https://github.com/achubnet/Tuber) by achubnet
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
