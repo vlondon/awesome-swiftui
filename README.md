@@ -184,6 +184,7 @@ maxcodes
 
 ### Helpers
 * [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui/) by Paul Hudson
+* [Swift Agent Skills: a curated directory of open source AI agent skills for Swift and SwiftUI](https://github.com/twostraws/Swift-Agent-Skills) by Paul Hudson
 * [Learning and Usage Guide](https://github.com/Jinxiansen/SwiftUI) by Jinxiansen
 * [SwiftUI Cheat Sheet](https://github.com/SimpleBoilerplates/SwiftUI-Cheat-Sheet) by SimpleBoilerplates
 * [SwiftUI phone number text field](https://github.com/MojtabaHs/iPhoneNumberField) by MojtabaHs
