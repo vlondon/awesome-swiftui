@@ -272,6 +272,7 @@ maxcodes
 * [Gaal Health: open source health app for iPhone, iPad, Mac and Vision Pro that computes sleep, recovery, strain and stress scores from Apple Health on device](https://github.com/soma-intelligence/gaal-health) by soma-intelligence
 * [Waybill: 3D logistics idle game for iPad built with RealityKit and SwiftUI](https://github.com/Yvsleyen00941/Waybill) by Yorben Vander Sleyen
 * [Create: Apple Vision Pro 3D painting app with SwiftUI windows and ornaments over a Metal immersive renderer](https://github.com/100visionapps/create-visionos) by Adam Roszyk
+* [Agent Allowance: menu bar app that shows the allowance left in your AI coding agents (Codex, Claude, Cursor and others)](https://github.com/vlondon/AgentUsage) by vlondon
 
 
 ## 💻 Courses
