@@ -269,6 +269,7 @@ maxcodes
 * [Plainsay — MIT-licensed native macOS menu bar dictation app (SwiftUI + AppKit) with on-device WhisperKit and NVIDIA Parakeet TDT v3](https://github.com/conrader/plainsay) by conrader
 * [Yap: fast, private, open source voice dictation for macOS](https://github.com/FrigadeHQ/yap) by FrigadeHQ
 * [MacYT: native macOS SwiftUI frontend for yt-dlp with format selection and SponsorBlock](https://github.com/sameerbajaj/MacYT) by Sameer Bajaj
+* [Gaal Health: open source health app for iPhone, iPad, Mac and Vision Pro that computes sleep, recovery, strain and stress scores from Apple Health on device](https://github.com/soma-intelligence/gaal-health) by soma-intelligence
 
 
 ## 💻 Courses
