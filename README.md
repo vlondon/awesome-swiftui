@@ -268,6 +268,7 @@ maxcodes
 * [App Store Connect and Firebase manager for iPhone and iPad, offline-first with SwiftData](https://github.com/r1b2ns/stack-connect) by r1b2ns
 * [Plainsay — MIT-licensed native macOS menu bar dictation app (SwiftUI + AppKit) with on-device WhisperKit and NVIDIA Parakeet TDT v3](https://github.com/conrader/plainsay) by conrader
 * [Yap: fast, private, open source voice dictation for macOS](https://github.com/FrigadeHQ/yap) by FrigadeHQ
+* [MacYT: native macOS SwiftUI frontend for yt-dlp with format selection and SponsorBlock](https://github.com/sameerbajaj/MacYT) by Sameer Bajaj
 
 
 ## 💻 Courses
