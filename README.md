@@ -271,6 +271,7 @@ maxcodes
 * [MacYT: native macOS SwiftUI frontend for yt-dlp with format selection and SponsorBlock](https://github.com/sameerbajaj/MacYT) by Sameer Bajaj
 * [Gaal Health: open source health app for iPhone, iPad, Mac and Vision Pro that computes sleep, recovery, strain and stress scores from Apple Health on device](https://github.com/soma-intelligence/gaal-health) by soma-intelligence
 * [Waybill: 3D logistics idle game for iPad built with RealityKit and SwiftUI](https://github.com/Yvsleyen00941/Waybill) by Yorben Vander Sleyen
+* [Create: Apple Vision Pro 3D painting app with SwiftUI windows and ornaments over a Metal immersive renderer](https://github.com/100visionapps/create-visionos) by Adam Roszyk
 
 
 ## 💻 Courses
