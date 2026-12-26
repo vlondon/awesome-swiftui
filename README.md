@@ -258,6 +258,7 @@ maxcodes
 * [PureMac - A free, open-source macOS cleaner app with scheduled auto-cleaning, no telemetry](https://github.com/momenbasel/PureMac) by momenbasel
 * [Native Mac paint and screenshot markup app: AppKit document layer, SwiftUI interface, UI-free drawing engine in a separate package, no third-party dependencies](https://github.com/joshlin2201/itspaint) by joshlin2201 (Josh Lin)
 * [macOS menu bar app that routes chosen domains and services around your VPN](https://github.com/GeiserX/VPN-Bypass) by GeiserX
+* [Hosting, domains, DNS and analytics workspace for 27 providers, with Swift Charts and adaptive iPad layout](https://github.com/apoorvdarshan/verceltics) by Apoorv Darshan
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
