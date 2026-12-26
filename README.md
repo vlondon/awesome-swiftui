@@ -257,6 +257,7 @@ maxcodes
 * [Animal Crossing New Horizons Companion App](https://github.com/Dimillian/ACHNBrowserUI) by Dimillian (Thomas Ricouard)
 * [PureMac - A free, open-source macOS cleaner app with scheduled auto-cleaning, no telemetry](https://github.com/momenbasel/PureMac) by momenbasel
 * [Native Mac paint and screenshot markup app: AppKit document layer, SwiftUI interface, UI-free drawing engine in a separate package, no third-party dependencies](https://github.com/joshlin2201/itspaint) by joshlin2201 (Josh Lin)
+* [macOS menu bar app that routes chosen domains and services around your VPN](https://github.com/GeiserX/VPN-Bypass) by GeiserX
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
