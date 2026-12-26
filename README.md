@@ -265,6 +265,7 @@ maxcodes
 * [Calm iOS player for your YouTube channels that skips in-video sponsor reads, built with SwiftUI, SwiftData and CloudKit](https://github.com/achubnet/Tuber) by achubnet
 * [Ieum: live captions and translation for Mac meetings between English, Korean, Japanese and Chinese, on-device, with a SwiftUI and AppKit overlay](https://github.com/stoneidev/ieum) by stoneidev
 * [App Store Connect and Firebase manager for iPhone and iPad, offline-first with SwiftData](https://github.com/r1b2ns/stack-connect) by r1b2ns
+* [Plainsay — MIT-licensed native macOS menu bar dictation app (SwiftUI + AppKit) with on-device WhisperKit and NVIDIA Parakeet TDT v3](https://github.com/conrader/plainsay) by conrader
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
