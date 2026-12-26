@@ -25,7 +25,6 @@ A list of articles, tutorials, guides and videos about SwiftUI and Combine. **Fe
   - [Libraries](#libraries)
   - [Combine](#combine)
   - [Open Source Apps](#open-source-apps)
-  - [Apps](#apps)
 - [Courses](#-courses)
 - [Books](#-books)
   - [SwiftUI](#swiftui)
@@ -267,10 +266,6 @@ maxcodes
 * [Ieum: live captions and translation for Mac meetings between English, Korean, Japanese and Chinese, on-device, with a SwiftUI and AppKit overlay](https://github.com/stoneidev/ieum) by stoneidev
 * [App Store Connect and Firebase manager for iPhone and iPad, offline-first with SwiftData](https://github.com/r1b2ns/stack-connect) by r1b2ns
 * [Plainsay — MIT-licensed native macOS menu bar dictation app (SwiftUI + AppKit) with on-device WhisperKit and NVIDIA Parakeet TDT v3](https://github.com/conrader/plainsay) by conrader
-
-## Apps
-* [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
-* [Photo Widget](https://apps.apple.com/app/id1532588789) by Sindre Sorhus
 
 
 ## 💻 Courses
