@@ -264,6 +264,7 @@ maxcodes
 * [Lyricar: synced Spotify lyrics on the Lock Screen, Dynamic Island, widgets and CarPlay](https://github.com/noluyorAbi/lyricar) by noluyorAbi
 * [Calm iOS player for your YouTube channels that skips in-video sponsor reads, built with SwiftUI, SwiftData and CloudKit](https://github.com/achubnet/Tuber) by achubnet
 * [Ieum: live captions and translation for Mac meetings between English, Korean, Japanese and Chinese, on-device, with a SwiftUI and AppKit overlay](https://github.com/stoneidev/ieum) by stoneidev
+* [App Store Connect and Firebase manager for iPhone and iPad, offline-first with SwiftData](https://github.com/r1b2ns/stack-connect) by r1b2ns
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
