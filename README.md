@@ -273,6 +273,7 @@ maxcodes
 * [Waybill: 3D logistics idle game for iPad built with RealityKit and SwiftUI](https://github.com/Yvsleyen00941/Waybill) by Yorben Vander Sleyen
 * [Create: Apple Vision Pro 3D painting app with SwiftUI windows and ornaments over a Metal immersive renderer](https://github.com/100visionapps/create-visionos) by Adam Roszyk
 * [Agent Allowance: menu bar app that shows the allowance left in your AI coding agents (Codex, Claude, Cursor and others)](https://github.com/vlondon/AgentUsage) by vlondon
+* [EasySeal: 100% offline electronic seal studio, physical stamp cutout tool, and PDF stamper for iPhone, iPad, and Mac Catalyst built with SwiftUI, CoreGraphics, PDFKit, and PencilKit](https://github.com/youyinian288/EasySeal-ios-opensource) by youyinian288
 
 
 ## 💻 Courses
