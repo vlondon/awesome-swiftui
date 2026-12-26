@@ -262,6 +262,7 @@ maxcodes
 * [macOS menu bar app that remembers window layouts and Spaces per external monitor and restores them on reconnect](https://github.com/tumingke0/LayoutKeeper) by tumingke0
 * [Lyricar: synced Spotify lyrics on the Lock Screen, Dynamic Island, widgets and CarPlay](https://github.com/noluyorAbi/lyricar) by noluyorAbi
 * [Calm iOS player for your YouTube channels that skips in-video sponsor reads, built with SwiftUI, SwiftData and CloudKit](https://github.com/achubnet/Tuber) by achubnet
+* [Ieum: live captions and translation for Mac meetings between English, Korean, Japanese and Chinese, on-device, with a SwiftUI and AppKit overlay](https://github.com/stoneidev/ieum) by stoneidev
 
 ## Apps
 * [Healr](https://apps.apple.com/ca/app/healr/id1492834816) by Healr Street
