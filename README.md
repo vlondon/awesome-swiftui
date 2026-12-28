@@ -219,6 +219,7 @@ maxcodes
 * [SwipeSelect: Photos-style swipe to multi-select for SwiftUI lists and grids](https://github.com/Mironlive/swipe-select-swiftui) by Mironov
 * [CachedAsyncImage: The simplest way to add cache to your AsyncImage](https://github.com/lorenzofiamingo/swiftui-cached-async-image) by Lorenzo Fiamingo
 * [SwiftUIOTPEntry: customizable field for one-time passwords and PIN codes](https://github.com/julioarregoitia/SwiftUIOTPEntry) by julioarregoitia
+* [Icon Monks: MIT icon library with a SwiftUI package and five weights](https://github.com/designmonks-llc/icon-monks) by Atiqur Rahaman
 
 ### Combine
 * [Hover an async combine supported network library](https://github.com/onurhuseyincantay/Hover) by Onur H. Cantay
