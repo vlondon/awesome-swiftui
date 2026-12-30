@@ -267,6 +267,7 @@ maxcodes
 * [Waybill: 3D logistics idle game for iPad built with RealityKit and SwiftUI](https://github.com/Yvsleyen00941/Waybill) by Yorben Vander Sleyen
 * [Create: Apple Vision Pro 3D painting app with SwiftUI windows and ornaments over a Metal immersive renderer](https://github.com/100visionapps/create-visionos) by Adam Roszyk
 * [Agent Allowance: menu bar app that shows the allowance left in your AI coding agents (Codex, Claude, Cursor and others)](https://github.com/vlondon/AgentUsage) by vlondon
+* [Shatl: a lightweight native BitTorrent client for Mac with an adaptive interface](https://github.com/mamontov-design/Shatl) by Igor Mamontov
 
 
 ## 💻 Courses
