@@ -269,6 +269,7 @@ maxcodes
 * [Create: Apple Vision Pro 3D painting app with SwiftUI windows and ornaments over a Metal immersive renderer](https://github.com/100visionapps/create-visionos) by Adam Roszyk
 * [Agent Allowance: menu bar app that shows the allowance left in your AI coding agents (Codex, Claude, Cursor and others)](https://github.com/vlondon/AgentUsage) by vlondon
 * [Shatl: a lightweight native BitTorrent client for Mac with an adaptive interface](https://github.com/mamontov-design/Shatl) by Igor Mamontov
+* [Pippa: local AI desktop agent for Apple Silicon Macs with notch confirmation cards and one-click undo](https://github.com/tschnorpfeil/pippa) by Tobias Schnorpfeil
 
 
 ## 💻 Courses
